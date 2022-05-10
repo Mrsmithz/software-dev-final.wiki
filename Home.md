@@ -20,7 +20,33 @@ docker-compose up
 yarn test
 ```
 
-## for frotnend
+## for frontend
 ```
 yarn test
+```
+
+# Service Endpoints
+
+## Backend
+```
+http://localhost:18000
+```
+
+## Frontend
+```
+http://localhost:18080
+```
+
+## Prometheus for Backend
+```
+http://localhost:9100/metrics
+```
+## zipkin for tracing backend
+```
+http://localhost:9411
+```
+
+## grafana
+```
+http://localhost:19999
 ```
