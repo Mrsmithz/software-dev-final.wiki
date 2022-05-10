@@ -24,6 +24,11 @@ yarn test
 ```
 yarn test
 ```
+# How to deploy
+## Jenkins Pipeline
+```
+use Jenkinsfile for Pipeline scipts
+```
 
 # Service Endpoints
 
