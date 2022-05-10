@@ -12,3 +12,15 @@ docker compose up
 ```
 docker-compose up
 ```
+
+# How to test
+
+## for backend
+```
+yarn test
+```
+
+## for frotnend
+```
+yarn test
+```
